@@ -1,0 +1,21 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Personal configuration
+config.json
+
+# Log files
+*.log
+
+# Temporary editor files
+tempCodeRunnerFile.py
+*.tmp
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.vscode/

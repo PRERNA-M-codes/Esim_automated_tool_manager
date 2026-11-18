@@ -1,0 +1,25 @@
+
+{
+    "tools": {
+        "python": {
+            "command": "python",
+            "expected_version": "3.14",
+            "path": ""
+        },
+        "git": {
+            "command": "git",
+            "expected_version": "2.55",
+            "path": ""
+        },
+        "ngspice": {
+            "command": "ngspice",
+            "expected_version": "unknown",
+            "path": ""
+        },
+        "kicad": {
+            "command": "kicad-cli",
+            "expected_version": "10.0.8",
+            "path": ""
+        }
+    }
+}
